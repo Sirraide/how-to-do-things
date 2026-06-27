@@ -9,3 +9,5 @@ This assumes Fedora w/ KDE.
 3. Reboot.
 
 This will remove the hibernate button from the UI and disable hibernation.
+
+Good riddance.
