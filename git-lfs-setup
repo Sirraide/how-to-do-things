@@ -1,0 +1,5 @@
+# How to set up git lfs after cloning a repo that uses it:
+1. Install the `git-lfs` package.
+2. Run `git lfs install` (this is _not_ the same as step 1!)
+3. Run `git lfs fetch`
+4. Run `git lfs checkout`
