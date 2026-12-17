@@ -1,7 +1,7 @@
 # How to create a custom keyboard layout on linux
 Adapted from https://xkbcommon.org/doc/current/user-configuration.html
 
-On Wayland, there is a simpler way to do this: create the directory `~/.config/xkb`. Then, assuming your keyboard layout file is called `foo`, create the directory `~/.config/xkb/symbols` and put that layout inside it. Then, create `~/.config/xkb/rules/evdev.xml` with the following contents:
+On Wayland, there is a simpler way to do this: create the directory `~/.config/xkb`. Then create the directory `~/.config/xkb/symbols` and put your keyboard layout file inside it. Then, create `~/.config/xkb/rules/evdev.xml` with the following contents:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xkbConfigRegistry SYSTEM "xkb.dtd">
