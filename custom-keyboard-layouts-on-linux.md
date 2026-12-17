@@ -1,7 +1,9 @@
 # How to create a custom keyboard layout on linux
 Adapted from https://xkbcommon.org/doc/current/user-configuration.html
 
-On Wayland, there is a simpler way to do this: create the directory `~/.config/xkb`. Then create the directory `~/.config/xkb/symbols` and put your keyboard layout file inside it. Then, create `~/.config/xkb/rules/evdev.xml` with the following contents:
+On Wayland, there is a simpler way to do this: create the directory `~/.config/xkb`. Then create the directory `~/.config/xkb/symbols` and put your keyboard layout file inside it. 
+
+If this is your first custom keyboard layout, create `~/.config/xkb/rules/evdev.xml` with the following contents:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xkbConfigRegistry SYSTEM "xkb.dtd">
@@ -18,6 +20,8 @@ On Wayland, there is a simpler way to do this: create the directory `~/.config/x
 </xkbConfigRegistry>
 ```
 Note that the value of the `<name />` tag must be the name of the file you added to the `symbols` directory.
+
+If `evdev.xml` already exist, instead add an additional `<layout/>` tag to the `<layoutList/>` in the existing file.
 
 ## Legacy Tutorial
 The following are the steps that were required when I recently added my improved Greek keyboard layout ‘`aegreek`’.
